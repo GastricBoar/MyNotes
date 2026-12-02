@@ -9,7 +9,7 @@ tags:
 ***
 Il chipset è un insieme di circuiti integrati che funge da collegamento centrale per ciascun componente hardware.
 
-Nel passato ogni scheda madre aveva dei chips che si occupavano di gestire il flusso dati di un singolo componente, avevamo in giro delle schede madri con tantissimi singoli chip.
+Nel passato ogni scheda madre aveva dei chip che si occupavano di gestire il flusso dati di un singolo componente, avevamo in giro delle schede madri con tantissimi singoli chip.
 
 Con il tempo, tutti questi chip son stati raggruppati in due chip: northbridge e southbridge.
 
