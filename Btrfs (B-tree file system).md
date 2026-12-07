@@ -51,16 +51,17 @@ Ogni subvolume:
 - **può avere tanti snapshot indipendenti dagli altri subvolumi**
 - **convivide lo spazio su disco con gli altri subvolumi**
 - **fa parte dello stesso filesystem**
-- **NON è una partizione:** una partizione è separata fisicamente dal resto delle altre partizioni, mentre un subvolume è un'astrazione logica.
+- **NON è una partizione:** una partizione è separata dal resto delle altre partizioni, mentre un subvolume è un'astrazione logica.
 
 ### Perchè i subvolumi sono vantaggiosi?
-Sono vantaggiosi perchè se usi uno strumento per snapshot tipo [[Snapper]] puoi fare cose tipo:
+Perchè se usi uno strumento per snapshot tipo [[Snapper]] puoi fare qualcosa come:
+
 - fare snapshot solo di `/`
 - escludere `/home`
 - escludere `/var/log`
-- rollback del sistema **senza perdere i dati**
+- rollback del sistema senza perdere i dati
 
-Per esempio, potresti voler mettere tutto il contenuto della cartella log in un subvolume e poi ignorarlo in fase di snapshot, perchè quella pesa e non ha senso di esistere in uno snapshot.
+Per esempio, potresti voler mettere tutto il contenuto della cartella log in un subvolume e poi ignorarlo in fase di snapshot, perchè quella pesa e non ha senso di esistere dentro uno snapshot.
 
 ### Montare un subvolume
 Per utilizzare un subvolume devi prima montarlo su una directory, per esempio:

@@ -26,6 +26,6 @@ Le pagine sono come l'atomo dell'SSD.
 ### Tipi di SSD
 Ci sono diversi tipi di SSD: SATA, M.2 o NVMe (i più performanti).
 
-I primi due tipi di hardisk menzionati sfruttano lo standard [[SATA (Serial ATA)]], mentre gli SSD più veloci fanno uso dello standard [[NVMe]].
+I primi due tipi di hardisk menzionati sfruttano lo standard [[SATA (Serial ATA)]], mentre gli SSD più veloci fanno uso dello standard [[NVMe (Non-Volatile Memory Express)]].
 ***
 [[Frammentazione]]
