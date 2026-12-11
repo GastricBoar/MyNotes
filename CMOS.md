@@ -11,7 +11,7 @@ Complementary Metal-Oxide-Semiconductor, è un piccolo chip [[Hardware]] posizio
 
 Questa memoria ha bisogno di essere attiva anche quando il computer è spento o scollegato dalla presa di corrente, per questo si serve di una sua batteria indipendente ([[Batteria del CMOS]]).
 
-Il CMOS registra data e orario grazie a un orologio interno, chiamato [[RTC]].
+Il CMOS registra data e orario grazie a un orologio interno, chiamato [[RTC (Real-Time Clock)]].
 
 ***
 
