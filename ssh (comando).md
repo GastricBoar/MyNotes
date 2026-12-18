@@ -20,10 +20,10 @@ ssh -i ~/.ssh/id_ed25519 paolo@192.168.1.100
 #### ssh-copy-id
 Copia la chiave pubblica dal tuo PC al server remoto, aggiungendola al file `~/.ssh/authorized_keys` per l'utente specificato.
 
-Lanci il comando con la sintassi `ssh-copy-id [utente]@[host]`:
+Lanci il comando con la sintassi `ssh-copy-id [percorso chiave pubblica] [utente]@[host]`:
 
 ```bash
-ssh-copy-id paolo@192.168.1.100
+ssh-copy-id -i ~/.ssh/id_ed25519.pub paolo@192.168.1.100
 ```
 
 #### ssh-keygen -t (type)
