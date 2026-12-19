@@ -39,4 +39,3 @@ Per nominare alcune directory importanti in una tabella:
 | `/etc/apt/` | Configurazione di APT (Debian/Ubuntu). |
 
 ---
-[[Struttura del filesystem Linux]] | [[/home]] | [[/var]] | [[/usr]]
